@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Grog3D mascot (original drawing): a cute olive frog -->
+  <g stroke="#2f3d0f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- back feet -->
+    <ellipse cx="13" cy="54" rx="7" ry="3.6" fill="#6b8e23"/>
+    <ellipse cx="51" cy="54" rx="7" ry="3.6" fill="#6b8e23"/>
+    <!-- body -->
+    <ellipse cx="32" cy="45" rx="17" ry="12" fill="#7fa035"/>
+    <!-- head -->
+    <ellipse cx="32" cy="31" rx="22" ry="14" fill="#7fa035"/>
+    <!-- eye bumps -->
+    <circle cx="19" cy="19" r="9" fill="#7fa035"/>
+    <circle cx="45" cy="19" r="9" fill="#7fa035"/>
+  </g>
+  <!-- cover the bump/head seams -->
+  <ellipse cx="32" cy="27" rx="20" ry="9" fill="#7fa035"/>
+  <ellipse cx="32" cy="44" rx="15.5" ry="8" fill="#7fa035"/>
+  <!-- belly -->
+  <ellipse cx="32" cy="47" rx="10" ry="7" fill="#d2e0a8"/>
+  <!-- front feet -->
+  <g stroke="#2f3d0f" stroke-width="1.4" fill="#6b8e23">
+    <ellipse cx="22" cy="55.5" rx="4.5" ry="2.6"/>
+    <ellipse cx="42" cy="55.5" rx="4.5" ry="2.6"/>
+  </g>
+  <!-- eyes -->
+  <circle cx="19" cy="19" r="6.2" fill="#fff"/>
+  <circle cx="45" cy="19" r="6.2" fill="#fff"/>
+  <circle cx="20" cy="20" r="4" fill="#1d2808"/>
+  <circle cx="44" cy="20" r="4" fill="#1d2808"/>
+  <circle cx="21.4" cy="18.4" r="1.5" fill="#fff"/>
+  <circle cx="45.4" cy="18.4" r="1.5" fill="#fff"/>
+  <!-- blush -->
+  <ellipse cx="15" cy="33" rx="3.4" ry="2" fill="#f2a7a0" opacity="0.8"/>
+  <ellipse cx="49" cy="33" rx="3.4" ry="2" fill="#f2a7a0" opacity="0.8"/>
+  <!-- nostrils + smile -->
+  <circle cx="29.5" cy="28" r="0.8" fill="#2f3d0f"/>
+  <circle cx="34.5" cy="28" r="0.8" fill="#2f3d0f"/>
+  <path d="M24 33 Q32 39.5 40 33" fill="none" stroke="#2f3d0f" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

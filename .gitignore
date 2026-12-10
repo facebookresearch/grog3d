@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# Local outputs and weights
+out/
+*.ply
+*.glb
+.ruff_cache/
+# Editor/manual backups
+*.bak
+*.bak_*
+*~

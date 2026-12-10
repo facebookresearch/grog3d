@@ -1,0 +1,42 @@
+# Conda environment for grog3d inference (Linux x86_64, NVIDIA GPU, CUDA 12.8 wheels).
+#
+#   conda env create -f environment.yml
+#   conda activate grog3d
+#   bash install.sh         # builds flash-attn, nvdiffrast and the vendored CUDA extensions
+#
+# The CUDA 12.8 toolkit (nvcc + headers) is installed into the env itself, matching torch's
+# cu128 wheels, so no system CUDA install is needed or touched. Packages that need torch at
+# build time (flash-attn, nvdiffrast, third_party/*) are installed by install.sh.
+name: grog3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - eigen=3.4   # headers for CuMesh's cubvh extension
+  - ninja       # parallel CUDA extension builds
+  # CUDA 12.8 toolkit, inside the env (the same package names exist on conda-forge and defaults)
+  - cuda-nvcc=12.8
+  - cuda-cudart-dev=12.8
+  - cuda-libraries-dev=12.8   # cuBLAS / cuSPARSE / cuSOLVER / cuRAND headers torch extensions include
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.8.0
+      - torchvision==0.23.0
+      - xformers==0.0.32.post2   # built for torch 2.8.0
+      - triton                   # FlexGEMM kernels; torch pins the matching version
+      - transformers==4.57.1     # DINOv3ViTModel
+      - numpy<2                  # vggt-omega requires numpy<2
+      - scipy
+      - pillow
+      - safetensors
+      - trimesh
+      - einops
+      - opencv-python-headless
+      - tqdm
+      - filelock
+      - setuptools
+      - wheel
+      - packaging
+      - psutil
+      - pytest

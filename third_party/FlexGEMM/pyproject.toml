@@ -1,0 +1,24 @@
+[build-system]
+requires = [
+    "setuptools>=64",
+    "wheel",
+    "torch",
+]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "flex_gemm"
+version = "0.0.1"
+description = "A Cross-Platform Backend for High-Performance Sparse Convolutions"
+requires-python = ">=3.8"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Jianfeng Xiang", email = "belljig@outlook.com" }
+]
+dependencies = [
+    "torch>=2.4.0",
+    "triton>=3.2.0",
+    "filelock",
+]
