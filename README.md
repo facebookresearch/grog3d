@@ -6,7 +6,7 @@
 <sup>*</sup>Work done during an internship at Meta
 
 <p align="center">
-  <a href="TODO"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white" alt="Paper"></a>
+  <a href="https://arxiv.org/abs/2612.16782"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white" alt="Paper"></a>
   <a href="https://chinmay0301.github.io/grog3d/"><img src="https://img.shields.io/badge/Project-Page-6b8e23?logo=googlechrome&logoColor=white" alt="Project page"></a>
   <a href="https://huggingface.co/facebook/grog3d"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107" alt="Model weights on Hugging Face"></a>
   <a href="https://huggingface.co/spaces/facebook/grog3d"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-ff9d00" alt="Demo on Hugging Face Spaces"></a>
