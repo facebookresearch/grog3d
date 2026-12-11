@@ -252,7 +252,13 @@ folder.
 ## Citation
 
 ```bibtex
-TODO
+@article{talegaonkar2026grog3d,
+  title = {{Grog3D}: {3D} Grounded Generation of Complete Scenes from Sparse Views},
+  author = {Chinmay Talegaonkar and Roman Shapovalov and Andrea Vedaldi and Tom Monnier},
+  journal = {arXiv},
+  volume = {2612.16782},
+  year = {2026}
+}
 ```
 
 ## Acknowledgements
