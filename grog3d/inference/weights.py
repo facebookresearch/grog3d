@@ -54,7 +54,7 @@ def download(repo_id: str, token: str | None = None) -> str:
     from grog3d.config import WEIGHTS
     from huggingface_hub import snapshot_download
 
-    patterns = []
+    patterns = ["config.json"]  # used to count downloads of the model
     for path in WEIGHTS.values():  # a file, a .json/.safetensors pair, or a folder
         patterns += [path, f"{path}.json", f"{path}.safetensors", f"{path}/*"]
     snapshot_download(

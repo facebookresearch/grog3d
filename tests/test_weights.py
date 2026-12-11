@@ -16,6 +16,7 @@ from grog3d.inference import weights
 
 # The weights folder as uploaded (README "Weights"), plus files the download must skip.
 REPO_FILES = [
+    "config.json",  # fetched so the Hub counts the download
     "geo_flow.pt",
     "ss_flow.pt",
     "tex_flow.pt",

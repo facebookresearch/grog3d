@@ -244,6 +244,7 @@ Run the tests with `pytest tests` (the GPU tests skip without CUDA).
 The [facebook/grog3d](https://huggingface.co/facebook/grog3d) repository holds:
 
 ```
+config.json                                        # Model metadata; fetching it counts as a download on the Hub
 ss_flow.pt                                         # Grog3D SS flow
 geo_flow.pt                                        # Grog3D Geo flow
 tex_flow.pt                                        # Grog3D texture flow, --texture only
